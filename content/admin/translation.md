@@ -12,5 +12,5 @@ Override specific translations by creating a `config/lang/<locale>/custom.po` fi
 (e.g., `config/lang/de_DE/custom.po`).
 
 Alternatively, use a custom
-[Translation Mapper](https://github.com/MyIgel/TranslationMapper/)
+[Translation Mapper](https://codeberg.org/MyIgel/TranslationMapper)
 to replace text strings after translation.
