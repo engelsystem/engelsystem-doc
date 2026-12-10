@@ -13,3 +13,5 @@ See the [API specification]({{% ref "api/specification" %}}) for details.
 
 Access is limited to users in the `API` or `Bureaucrat` groups to enable testing
 without exposing it to regular users.
+
+The [OAuth2 server]({{% ref "api/oauth2" %}}) lets other applications log in users with their Engelsystem account.
